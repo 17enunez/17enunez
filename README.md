@@ -1,23 +1,23 @@
-# Hi, I'm Ela 👋
+# Hey, I'm Ela
 
 **Software Engineer | Biomedical Engineering Background**
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 I'm a passionate Software Engineer with a background in Biomedical Engineering, always striving to learn more and push boundaries. My journey blends coding with real-world impact, especially in healthcare and embedded systems. I believe that hard work does pay off!
 
 ---
 
-## 🔬 Top Skills & Technologies
+## Top Skills & Technologies
 
 - **Languages:** C++, Python, JavaScript
 - **Tech:** Machine Learning, Embedded Systems, MCUs, Web Applications
 
 ---
 
-## 🌟 Featured Project
+## Featured Project
 
 ### Breath-Based Biosensor for Hyperglycemia Detection
 
@@ -27,7 +27,7 @@ I'm a passionate Software Engineer with a background in Biomedical Engineering, 
 
 ---
 
-## 🏃‍♀️ Interests
+## Interests
 
 - Coding (always learning new things!)
 - Running (staying active fuels my creativity)
